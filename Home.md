@@ -34,6 +34,11 @@ A documentação distinguirá uma ferramenta detectada, uma integração impleme
 
 ## A base continua sendo o REA
 
-O REA AI será construído sobre o sistema completo do [[REA original](https://github.com/morluto/rea)](https://github.com/morluto/rea), preservando sua integração com agentes, funcionalidades, testes, documentação, licenças e créditos. As adaptações serão acrescentadas e verificadas em etapas.
+O REA AI será construído sobre o sistema completo do [REA original](https://github.com/morluto/rea), preservando sua integração com agentes, funcionalidades, testes, documentação, licenças e créditos. As adaptações serão acrescentadas e verificadas em etapas.
 
 **O objetivo:** permitir que o agente passe da pergunta “o que este programa faz?” a uma explicação sustentada por evidências e, quando você pedir, ajude a construir algo inspirado no que descobriu.
+## Explore o poder do REA AI
+
+[Abra a experiência visual interativa](https://rea-ai-showcase.kathiuscia.chatgpt.site) para explorar a visão do projeto, ver uma demonstração ilustrativa do fluxo de investigação e conhecer as integrações planejadas.
+
+> A página apresenta efeitos visuais e interações de demonstração. Ela não significa que as integrações ou capacidades exibidas já estejam implementadas.
